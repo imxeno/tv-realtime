@@ -1,7 +1,7 @@
-import { TradingViewAPI } from '../';
+import { TvStream } from '../';
 
 const bitcoinSymbol = 'BTCUSD';
-const tv = new TradingViewAPI();
+const tv = new TvStream();
 
 process.stdout.write('Loading...');
 

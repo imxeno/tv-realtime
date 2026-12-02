@@ -1,7 +1,7 @@
 import { EventEmitter } from 'events';
 import TypedEmitter from 'typed-emitter';
 
-import { TradingViewAPI } from './TradingViewAPI';
+import { TvStream } from './TvStream';
 import { TickerData } from './interfaces/TickerData';
 
 type MessageEvents = {
@@ -12,11 +12,11 @@ type MessageEvents = {
 export class TickerSubscription extends (EventEmitter as new () => TypedEmitter<MessageEvents>) {
   simpleOrProName: string;
   due!: number;
-  private api: TradingViewAPI;
+  private api: TvStream;
   private tickerData!: TickerData;
   destroyed = false;
 
-  constructor(api: TradingViewAPI, simpleOrProName: string) {
+  constructor(api: TvStream, simpleOrProName: string) {
     super();
     this.api = api;
     this.simpleOrProName = simpleOrProName;

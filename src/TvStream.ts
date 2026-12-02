@@ -1,9 +1,9 @@
 import { TickerSubscription } from './TickerSubscription';
-import { TradingViewWebSocket } from './TradingViewWebSocket';
+import { TvWebSocket } from './TvWebSocket';
 
-export class TradingViewAPI {
+export class TvStream {
   private subscriptionMap: Map<string, Set<TickerSubscription>> = new Map();
-  private ws: TradingViewWebSocket = new TradingViewWebSocket();
+  private ws: TvWebSocket = new TvWebSocket();
 
   public async setup() {
     this.ws.on('data', (simpleOrProName: string, status: string, data: any) => {

@@ -11,7 +11,7 @@ type MessageEvents = {
   data: (simpleOrProName: string, status: string, data: any) => void;
 };
 
-export class TradingViewWebSocket extends (EventEmitter as new () => TypedEmitter<MessageEvents>) {
+export class TvWebSocket extends (EventEmitter as new () => TypedEmitter<MessageEvents>) {
   private static DEFAULT_TIMEOUT = 3000;
   private static UNAUTHORIZED_USER_TOKEN = 'unauthorized_user_token';
   private static generateSession() {
@@ -65,7 +65,7 @@ export class TradingViewWebSocket extends (EventEmitter as new () => TypedEmitte
     const data = packet.data;
     // Handle session packet
     if (data.session_id) {
-      this.setAuthToken(TradingViewWebSocket.UNAUTHORIZED_USER_TOKEN);
+      this.setAuthToken(TvWebSocket.UNAUTHORIZED_USER_TOKEN);
       this.createQuoteSession();
       this.setQuoteFields(allQuoteFields);
       return;
@@ -87,7 +87,7 @@ export class TradingViewWebSocket extends (EventEmitter as new () => TypedEmitte
   }
 
   private createQuoteSession() {
-    this.quoteSession = TradingViewWebSocket.generateSession();
+    this.quoteSession = TvWebSocket.generateSession();
     this.wsSend('quote_create_session', [this.quoteSession]);
   }
 
@@ -118,7 +118,7 @@ export class TradingViewWebSocket extends (EventEmitter as new () => TypedEmitte
 
   private async wsReady(timeout?: number) {
     if (!timeout) {
-      timeout = TradingViewWebSocket.DEFAULT_TIMEOUT;
+      timeout = TvWebSocket.DEFAULT_TIMEOUT;
     }
     if (this.ws?.readyState === WebSocket.OPEN) {
       return;
@@ -141,7 +141,7 @@ export class TradingViewWebSocket extends (EventEmitter as new () => TypedEmitte
 
   private async tvSessionReady(timeout?: number) {
     if (!timeout) {
-      timeout = TradingViewWebSocket.DEFAULT_TIMEOUT;
+      timeout = TvWebSocket.DEFAULT_TIMEOUT;
     }
     await this.wsReady(timeout);
 
