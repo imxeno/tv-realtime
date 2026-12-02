@@ -1,6 +1,6 @@
 {
   "name": "tv-stream",
-  "version": "1.0.4",
+  "version": "2.0.0",
   "description": "Unofficial Node.js client for real-time market data from TradingView. Not affiliated with TradingView, Inc.",
   "keywords": [
     "trading",

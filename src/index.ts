@@ -1,4 +1,4 @@
-import { TradingViewAPI } from './TradingViewAPI';
+import { TvStream } from './TvStream';
 
-export { TradingViewAPI };
-export default TradingViewAPI;
+export { TvStream };
+export default TvStream;
