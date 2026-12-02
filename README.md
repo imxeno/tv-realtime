@@ -1,8 +1,8 @@
-# tv-stream
+# tv-realtime
 
-[![npm version](https://img.shields.io/npm/v/tv-stream.svg)](https://npmjs.com/package/tv-stream)
-![types](https://img.shields.io/npm/types/tv-stream)
-![license](https://img.shields.io/npm/l/tv-stream.svg)
+[![npm version](https://img.shields.io/npm/v/tv-realtime.svg)](https://npmjs.com/package/tv-realtime)
+![types](https://img.shields.io/npm/types/tv-realtime)
+![license](https://img.shields.io/npm/l/tv-realtime.svg)
 
 Really basic, unofficial Node.js client for real-time market data from TradingView.  
 _warning: the implementation is a little bit dirty, but hey, it works!_
@@ -19,11 +19,11 @@ _warning: the implementation is a little bit dirty, but hey, it works!_
 
 ```sh
 # npm
-npm install tv-stream
+npm install tv-realtime
 # yarn
-yarn add tv-stream
+yarn add tv-realtime
 # pnpm
-pnpm add tv-stream
+pnpm add tv-realtime
 ```
 
 ## Features
