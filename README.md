@@ -1,31 +1,36 @@
-# TradingView Scraper for Node.js
+# tv-stream
 
-[![npm version](https://img.shields.io/npm/v/tradingview-scraper.svg)](https://npmjs.com/package/tradingview-scraper)
-![types](https://img.shields.io/npm/types/tradingview-scraper)
-![license](https://img.shields.io/npm/l/tradingview-scraper.svg)
+[![npm version](https://img.shields.io/npm/v/tv-stream.svg)](https://npmjs.com/package/tv-stream)
+![types](https://img.shields.io/npm/types/tv-stream)
+![license](https://img.shields.io/npm/l/tv-stream.svg)
 
-Really basic TradingView data scraper for Node.js.  
+Really basic, unofficial Node.js client for real-time market data from TradingView.  
 _warning: the implementation is a little bit dirty, but hey, it works!_
+
+> **Disclaimer:** This is an independent, unofficial project. It is not affiliated with, endorsed by,
+> or connected to TradingView, Inc. "TradingView" is a trademark of TradingView, Inc. and is used here
+> only to describe the service this library works with.
+>
+> This library relies on an undocumented interface that may change or stop working at any time.
+> Your use of TradingView is subject to TradingView's own terms, and you are responsible for making
+> sure your use of this library complies with them.
 
 ## Installation
 
-```javascript
+```sh
 # npm
-npm install tradingview-scraper
+npm install tv-stream
 # yarn
-yarn add tradingview-scraper
+yarn add tv-stream
 # pnpm
-pnpm add tradingview-scraper
+pnpm add tv-stream
 ```
 
-## Featuring
+## Features
 
-- brand-shiny-new typescript typings
-- real-time data freshly ~~stolen~~ borrowed from TradingView's socket.io interface
-- almost 100% success rate of ~~stealing~~ borrowing data
-- 1:1 accuracy of ~~stolen~~ borrowed data _#confirmed_
-- HTTP Origin header spoofing so nobody will notice anything suspicious
-- okay, let's finally go into the _serious mode_, shall we?
+- TypeScript typings
+- real-time quote data over a WebSocket connection
+- simple ticker subscriptions and one-off fetches
 
 ## Usage
 
