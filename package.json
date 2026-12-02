@@ -39,7 +39,7 @@
   "scripts": {
     "build": "tsc",
     "lint": "eslint ./src --fix",
-    "prepublish": "tsc",
+    "prepublishOnly": "npm run build",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
